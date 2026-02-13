@@ -1,0 +1,20 @@
+﻿  clsDate_Library.cpp
+C:\Users\SMILE  2022\source\repos\clsDate_Library\clsDate_Library\clsString.h(40,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsDate_Library.cpp')
+  
+C:\Users\SMILE  2022\source\repos\clsDate_Library\clsDate_Library\clsString.h(45,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsDate_Library.cpp')
+  
+C:\Users\SMILE  2022\source\repos\clsDate_Library\clsDate_Library\clsString.h(55,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsDate_Library.cpp')
+  
+C:\Users\SMILE  2022\source\repos\clsDate_Library\clsDate_Library\clsString.h(186,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsDate_Library.cpp')
+  
+C:\Users\SMILE  2022\source\repos\clsDate_Library\clsDate_Library\clsString.h(315,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsDate_Library.cpp')
+  
+C:\Users\SMILE  2022\source\repos\clsDate_Library\clsDate_Library\clsString.h(357,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsDate_Library.cpp')
+  
+  clsDate_Library.vcxproj -> C:\Users\SMILE  2022\source\repos\clsDate_Library\x64\Debug\clsDate_Library.exe
